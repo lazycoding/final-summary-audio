@@ -1,0 +1,17 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "pwsh -NoProfile -ExecutionPolicy Bypass -File \"$HOME/plugins/final-summary-audio/scripts/speak-stop-summary.ps1\"",
+            "commandWindows": "powershell.exe -NoProfile -ExecutionPolicy Bypass -Command \"$p = Join-Path $env:USERPROFILE 'plugins\\final-summary-audio\\scripts\\speak-stop-summary.ps1'; if (-not (Test-Path -LiteralPath $p)) { $p = Join-Path $env:USERPROFILE '.codex\\plugins\\cache\\personal\\final-summary-audio\\0.1.0\\scripts\\speak-stop-summary.ps1' }; & $p\"",
+            "timeout": 30,
+            "statusMessage": "Speaking final summary"
+          }
+        ]
+      }
+    ]
+  }
+}

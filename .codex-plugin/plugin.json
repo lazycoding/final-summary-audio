@@ -1,0 +1,24 @@
+{
+  "name": "final-summary-audio",
+  "version": "0.1.0+codex.20260605101205",
+  "description": "Speaks Codex final turn summaries through local Windows text-to-speech.",
+  "author": {
+    "name": "Local developer"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Final Summary Audio",
+    "shortDescription": "Speak Codex final summaries with local TTS.",
+    "longDescription": "Adds a Stop lifecycle hook that reads Codex's latest assistant message and plays a concise version through Windows text-to-speech.",
+    "developerName": "Local developer",
+    "category": "Productivity",
+    "capabilities": [
+      "Lifecycle hooks",
+      "Text-to-speech"
+    ],
+    "defaultPrompt": [
+      "Use spoken final summaries for my Codex task."
+    ],
+    "brandColor": "#2563EB"
+  }
+}
